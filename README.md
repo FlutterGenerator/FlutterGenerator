@@ -1,6 +1,6 @@
 # FlutterGenerator Installation
 
-[![DevImpact Score](https://img.shields.io/badge/DevImpact_Score-58.0-blue?style=flat-square&logo=github)](https://devimpact.osamamabkhot.dev/user/FlutterGenerator)
+[![DevImpact Score](https://img.shields.io/badge/DevImpact_Score-59.0-blue?style=flat-square&logo=github)](https://devimpact.osamamabkhot.dev/user/FlutterGenerator)
 
 1. Download and install the PY (fwGeneratorOld.py) from [GitHub Releases](https://gist.github.com/7b65cb208155a30d43bfda55568843c7.git)
 2. Download Termux and run fwGenerator.py and copy the file and upload it to your GitHub with the name.
@@ -88,9 +88,9 @@ python fwGenerator.py /storage/emulated/0/MT2/apks/arm64-v8a/libflutter.so
 
 # Info
 
-**🚀 Dart Version: 𒁍 2.7.0-dev.2.1 ➢ 3.13.7**
+**🚀 Dart Version: 𒁍 2.7.0-dev.2.1 ➢ 3.14.0**
 
-**🚀 Flutter Version: 𒁍 v1.12.13+hotfix.5 ➢ 3.47.9**
+**🚀 Flutter Version: 𒁍 v1.12.13+hotfix.5 ➢ 3.50.1**
 
 Find Dart Version
 -------
