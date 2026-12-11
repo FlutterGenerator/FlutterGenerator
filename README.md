@@ -88,9 +88,9 @@ python fwGenerator.py /storage/emulated/0/MT2/apks/arm64-v8a/libflutter.so
 
 # Info
 
-**🚀 Dart Version: 𒁍 2.7.0-dev.2.1 ➢ 3.14.0**
+**🚀 Dart Version: 𒁍 2.7.0-dev.2.1 ➢ 3.14.2**
 
-**🚀 Flutter Version: 𒁍 v1.12.13+hotfix.5 ➢ 3.50.1**
+**🚀 Flutter Version: 𒁍 v1.12.13+hotfix.5 ➢ 3.50.2**
 
 Find Dart Version
 -------
